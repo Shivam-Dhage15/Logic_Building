@@ -1,5 +1,3 @@
-// input 10
-//output 
 
 #include<stdio.h>
 #include<stdlib.h>
