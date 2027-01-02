@@ -11,7 +11,6 @@ int Summation(int iNo)
     return iSum;
 }
 
-
 int main()
 {
     int iValue = 0;
@@ -23,7 +22,6 @@ int main()
     iRet = Summation(iValue);
 
     printf("Summation is : %d\n",iRet);
-
 
     return EXIT_SUCCESS;
 }
