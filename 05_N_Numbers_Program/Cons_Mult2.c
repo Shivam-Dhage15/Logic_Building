@@ -25,6 +25,5 @@ int main()
 
     printf("Factorial is : %d\n",iRet);
 
-
     return EXIT_SUCCESS;
 }
