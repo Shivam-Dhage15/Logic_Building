@@ -1,9 +1,6 @@
 #include<stdio.h>
 #include<stdlib.h>
 
-
-
-
 int main()
 {
     int iValue = 0;
@@ -16,8 +13,6 @@ int main()
     {
         printf("%d\n",iCnt);
     }
-
-
 
     return EXIT_SUCCESS;
 }
